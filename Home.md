@@ -4,7 +4,7 @@ Pantry Chef
 
 # Pantry Chef Documents
 
-* MVP List
++ [MVP LIST](mvp-list)
 * Schema
 * Sample State
 * Frontend routes and components
