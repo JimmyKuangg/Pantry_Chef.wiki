@@ -8,7 +8,4 @@ Pantry Chef
 + [Schema](schema)
 + [Day by Day](Group-Members-and-Day-by-Day)
 
-* Sample State
-* Frontend routes and components
-* Backend routes
 
